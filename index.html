@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christmas Tree Canvas Animations</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    background: radial-gradient(circle at 50% 0%, #12202e 0%, #070b10 55%, #04060a 100%);
+    color: #e8eef6;
+    font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    padding: 48px 24px;
+  }
+  h1 { font-size: 28px; font-weight: 600; letter-spacing: .5px; }
+  h1 span { color: #7fd4b0; }
+  .sub { color: #8b9bad; font-size: 14px; margin: 10px 0 40px; }
+  .cards { display: flex; gap: 24px; flex-wrap: wrap; justify-content: center; max-width: 900px; }
+  a.card {
+    display: block; width: 380px; padding: 28px 26px;
+    background: rgba(255,255,255,.04);
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 16px; text-decoration: none; color: inherit;
+    transition: transform .18s ease, border-color .18s ease, background .18s ease;
+  }
+  a.card:hover { transform: translateY(-4px); border-color: rgba(127,212,176,.45); background: rgba(127,212,176,.06); }
+  .tag { display: inline-block; font-size: 12px; color: #7fd4b0; border: 1px solid rgba(127,212,176,.35);
+         border-radius: 999px; padding: 3px 10px; margin-bottom: 14px; }
+  .name { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+  .desc { font-size: 13.5px; line-height: 1.7; color: #9aa9ba; }
+  footer { margin-top: 44px; font-size: 12.5px; color: #6b7a8a; text-align: center; line-height: 1.8; }
+  footer a { color: #7fd4b0; text-decoration: none; }
+</style>
+</head>
+<body>
+  <h1>Christmas Tree <span>Canvas</span> Animations</h1>
+  <p class="sub">纯前端 · 零依赖 · 单文件 HTML · Canvas 2D</p>
+
+  <div class="cards">
+    <a class="card" href="christmas_tree_cycle.html">
+      <span class="tag">粒子 · 配色轮转</span>
+      <div class="name">christmas_tree_cycle</div>
+      <div class="desc">数千发光粒子聚成圣诞树，六套配色自动轮转；星空、流星、烟花，背景滚动显示自身源码。</div>
+    </a>
+    <a class="card" href="realistic_tree.html">
+      <span class="tag">写实 · 分层伪 3D</span>
+      <div class="name">realistic_tree</div>
+      <div class="desc">分层裁剪的写实树冠，逐枝绘制松针；极光、月亮光晕、地雾、灯串、鹿剪影与诗句碎片。</div>
+    </a>
+  </div>
+
+  <footer>
+    建议在电脑端用 Chrome / Edge 观看 · 手机可能掉帧<br>
+    <a href="https://github.com/SVBIN/christmas-tree-canvas">GitHub 仓库</a> ·
+    许可 CC BY-NC 4.0（署名，禁止商用）
+  </footer>
+</body>
+</html>
